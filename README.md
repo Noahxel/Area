@@ -6,7 +6,6 @@
 - [Documentation](#documentation-)
 - [Technology Stack](#technology-stack-)
 - [Libraries Used](#libraries-used-)
-- [AREA Diagram](#area-diagram-)
 - [Integrated External Services](#integrated-external-services)
 - [Getting Started with AREA](#getting-started-with-area-)
 - [Contributors](#contributors-)
@@ -39,16 +38,13 @@ AREA (Action Reaction) is an automation platform designed to automate interactio
 
 ## Documentation 📖
 
-Below you'll find links to detailed documentation for the AREA project, including technical information, user guides, and system diagrams.
+Below you'll find links to detailed documentation for the AREA project, including technical information and a user guide.
 
 - **Technical Documentation**: Detailed information on the system architecture, libraries used, and API references.  
-🔗 [Read the Technical Documentation](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/edit?utm_content=DAFwICz4VGY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) 🔗
+🔗 [Read the Technical Documentation](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/view) 🔗
 
 - **User Guide**: Instructions on how to use the AREA platform, set up triggers and actions, and integrate services.  
-🔗 [Read the User Guide](https://www.canva.com/design/DAFwIbsQJVE/1CG-esl8EwN7hWhHDWXmHQ/edit?utm_content=DAFwIbsQJVE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) 🔗
-
-- **System Diagram**: Visual representation of the AREA system components and their interactions.  
-🔗 [View the AREA Diagram](https://drive.google.com/file/d/1JO7P4ckywCi8hnC5euNMw6AVnJKtVCMT/view?usp=drive_link) 🔗
+🔗 [Read the User Guide](https://www.canva.com/design/DAFwIbsQJVE/1CG-esl8EwN7hWhHDWXmHQ/view) 🔗
 
 <br>
 
@@ -134,33 +130,22 @@ This section describes the key technologies used for building and deploying AREA
 
 For a comprehensive list of all libraries and dependencies utilized in this project, as well as their versions and purposes, please refer to our detailed technical documentation. The documentation provides in-depth insights into how each library contributes to the functionality of AREA and ensures that all components work seamlessly together.
 
-🔗 [Read the full technical documentation for libraries details](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/edit?utm_content=DAFwICz4VGY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
-
-<br>
-
-## AREA Diagram 📈
-
-<div style="text-align: right;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Diagrams.net_Logo.svg/800px-Diagrams.net_Logo.svg.png" alt="Draw.io Logo" width="60" style="display: block; margin: auto;">
-</div>
-
-🔗 [View AREA Diagram](https://drive.google.com/file/d/1JO7P4ckywCi8hnC5euNMw6AVnJKtVCMT/view?usp=drive_link).
+🔗 [Read the full technical documentation for libraries details](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/view).
 
 <br>
 
 ## Integrated External Services
 
-<div style="text-align: right;">
-  <img src="https://openweathermap.org/themes/openweathermap/assets/img/mobile_app/android-app-top-banner.png" alt="OpenWeather Logo" width="60">
-  <img src="https://t3.ftcdn.net/jpg/05/29/73/96/360_F_529739662_yRW6APsQg3PaJGQ6afQL8hDdod0OR1re.jpg" alt="dateTime logo" width="60">
-  <img src="https://camo.githubusercontent.com/8b52e302122a31c683c4a9cf8e71d29cc8aba3ebb6a5ac7ae7818b5b14ba1c15/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f676f6f676c652e737667" alt="Google Logo" width="60"">
-  <img src="https://camo.githubusercontent.com/4a3dd8d10a27c272fd04b2ce8ed1a130606f95ea6a76b5e19ce8b642faa18c27/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f676d61696c2e737667" alt="Gmail Logo" width="60">
-  <img src="https://camo.githubusercontent.com/d54e97f5edde790381f7e62b217410df33e066a0dc8f692f2fc6b25fc1768b0c/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f796f75747562652e737667" alt="YouTube Logo" width="60">
-  <img src="https://camo.githubusercontent.com/dfd07c1182528521769ef6260a2cb26abd3bc107b1089da677984ed9ad88db76/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f64726f70626f782e737667" alt="Dropbox Logo" width="60">
-  <img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="GitHub Logo" width="60">
-  <img src="https://camo.githubusercontent.com/15d4e1b8bf3ed25b7131cc93f248f86cc42deaf9e19fdb61aa1ba3b46e0400a5/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f73706f746966792e737667" alt="Spotify Logo" width="60">
-  <img src="https://camo.githubusercontent.com/c5942c39052ad962364ea8286a6991f7a9b036bf1d96d20db346d9dfd844dfa4/68747470733a2f2f6564656e742e6769746875622e696f2f537570657254696e7949636f6e732f696d616765732f7376672f7477697463682e737667" alt="Twitch Logo" width="60">
-</div>
+<p>
+  <img src="front/web/public/servicesLogo/openWeather.png" alt="openWeather" width="48">
+  <img src="front/web/public/servicesLogo/dateTime.png" alt="dateTime" width="48">
+  <img src="front/web/public/servicesLogo/gmail.png" alt="gmail" width="48">
+  <img src="front/web/public/servicesLogo/youtube.png" alt="youtube" width="48">
+  <img src="front/web/public/servicesLogo/dropbox.png" alt="dropbox" width="48">
+  <img src="front/web/public/servicesLogo/github.png" alt="github" width="48">
+  <img src="front/web/public/servicesLogo/spotify.png" alt="spotify" width="48">
+  <img src="front/web/public/servicesLogo/twitch.png" alt="twitch" width="48">
+</p>
 
 <br>
 
@@ -173,7 +158,7 @@ Ingredients are key data snippets extracted from triggers, automatically identif
 
 For complete details of each service trigger, actions and ingredients read the full technical documentation:
 
-🔗 [AREA Technical Documentation](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/edit?utm_content=DAFwICz4VGY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
+🔗 [AREA Technical Documentation](https://www.canva.com/design/DAFwICz4VGY/VmUUTWtZ4N9dbpc8okFW3w/view).
 
 <br>
 

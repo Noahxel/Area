@@ -50,15 +50,15 @@ exports.generateDescription = async function (area) {
             "parameters": [
               {
                 "name": "to_address",
-                "input": "patteinh@gmail.com lola@gmail.com"
+                "input": "alice@example.com bob@example.com"
               },
               {
                 "name": "cc_address",
-                "input": "patteinh@gmail.com"
+                "input": "alice@example.com"
               },
               {
                 "name": "bcc_address",
-                "input": "patteinh@gmail.com"
+                "input": "alice@example.com"
               },
               {
                 "name": "subject",
@@ -76,7 +76,7 @@ exports.generateDescription = async function (area) {
           }
         ]
       }
-    Send an email to patteinh@gmail.com and lola@gmail.com when a new spotify track was listen.
+    Send an email to alice@example.com and bob@example.com when a new spotify track was listen.
     If u see words under <> just precise that this is link to the trigger.
     140 letters max for teh description !.
     now you need to provide description for:

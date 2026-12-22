@@ -1,3 +1,7 @@
 # dependencies
 node_modules/
 .env
+# Signing keys and machine-specific Flutter files
+*.keystore
+*.jks
+local.properties
