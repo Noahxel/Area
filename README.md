@@ -8,7 +8,6 @@
 - [Libraries Used](#libraries-used-)
 - [Integrated External Services](#integrated-external-services)
 - [Getting Started with AREA](#getting-started-with-area-)
-- [Contributors](#contributors-)
 
 <br>
 
@@ -189,12 +188,3 @@ For complete details of each service trigger, actions and ingredients read the f
    - AREA Web Client: Access `https://techparisarea.com` to ensure the web client is operational.
 6. Ensure proper ports are opened in your EC2 security group and services are configured to use HTTPS with the correct SSL certificates for encryption.
 
-<br>
-
-## Contributors 👥
-
-- ADELE DE PREMONVILLE
-- NOAH LE VEVE
-- LUCAS HOLCZINGER
-- HUGO PATTEIN
-- LOUIS CHAMBON
